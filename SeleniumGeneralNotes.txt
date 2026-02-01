@@ -1,0 +1,17 @@
+Section 34 GenAI Github copilot plugin for Selenium Java Framework code generation
+
+261
+
+GitHub Copilot
+
+Intellij for community
+
+Selenium Java Framework
+
+
+@Project where the driver.get() is used in this project?
+
+
+
+
+
